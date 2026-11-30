@@ -113,7 +113,7 @@ viralbox = (f'<section class="box viral" id="viral"><h2 style="--c:#e53935"><spa
 updated = date.fromisoformat(newest).strftime("%-d %B %Y")
 
 page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="MegaClip: free browser games, no downloads. Hand-picked new web games, retro classics and fan projects you can play in a tab."><link rel="canonical" href="https://megaclip.games/"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#1e63b5"><script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script><script defer src="/_vercel/insights/script.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="MegaClip: free browser games, no downloads. Hand-picked new web games, retro classics and fan projects you can play in a tab."><link rel="canonical" href="https://megaclip.games/"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#1e63b5">
 <title>MegaClip :: Free Online Games!</title><style>
 *{{box-sizing:border-box}}
 body{{margin:0;background:#1d4f8c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M0 0h4v4H0zM4 4h4v4H4z' fill='%23ffffff' fill-opacity='.04'/%3E%3C/svg%3E");

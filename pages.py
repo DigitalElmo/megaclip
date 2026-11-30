@@ -4,7 +4,7 @@ import json, html, os, re, unicodedata
 
 E = html.escape
 SITE = "https://megaclip.games"
-VA = "<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src=\"/_vercel/insights/script.js\"></script>"
+VA = ""  # Cloudflare Web Analytics is injected at the edge (allowed in _headers CSP)
 PHONE = {"yes": ("y", "&#128241; Works on a phone"), "no": ("n", "&#128187; Needs a computer"), "maybe": ("m", "&#128241;? Might work on a phone")}
 STATUS = {"easy": ("Easy install", "#2e9e2e", "A ready-made PC version with a simple installer or launcher."),
           "play": ("PC version", "#1f63b8", "Fans have made a PC version. Some are still early, so read the project page first."),
