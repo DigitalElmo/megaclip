@@ -273,7 +273,15 @@ hdr = [("Content-Security-Policy", csp), ("X-Frame-Options", "DENY"), ("X-Conten
        ("Strict-Transport-Security", "max-age=63072000; includeSubDomains")]
 # Old game URLs that were renamed: send visitors (and Google) to the new page
 REDIRECTS = [("/game/inxanitylabs-com-75-games-includes-paid-games-skip-those", "/game/inxanity-labs"),
-             ("/game/bolt-pit", "/category/shoot")]
+             ("/game/bolt-pit", "/category/shoot"),
+             ("/game/halo-ce-full-page", "/game/halo-ce"),
+             ("/game/nacht-der-untoten-waw-zombies", "/game/world-at-war-zombies-all-4-maps"),
+             ("/game/borderhold", "/category/multi"), ("/game/smash-web-melee-online", "/category/multi"),
+             ("/game/pokebattles-pokemon-x-backpack-battles", "/category/pokemon"), ("/game/bravery", "/category/indie"),
+             ("/game/m-i-s-t-a-r", "/category/shoot"), ("/game/vonn", "/category/strategy"),
+             ("/game/torpeduck", "/category/multi"), ("/game/pond-royale", "/category/multi"),
+             ("/game/gauss-wars", "/category/strategy"), ("/game/pokemon-snake", "/category/pokemon"),
+             ("/game/hellstrand", "/category/strategy")]
 json.dump({"$schema": "https://openapi.vercel.sh/vercel.json", "cleanUrls": True,
            "redirects": [{"source": a, "destination": b, "permanent": True} for a, b in REDIRECTS],
            "headers": [{"source": "/(.*)", "headers": [{"key": k, "value": v} for k, v in hdr]}]},

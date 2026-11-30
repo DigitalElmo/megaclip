@@ -11,6 +11,71 @@
    "source": "/game/bolt-pit",
    "destination": "/category/shoot",
    "permanent": true
+  },
+  {
+   "source": "/game/halo-ce-full-page",
+   "destination": "/game/halo-ce",
+   "permanent": true
+  },
+  {
+   "source": "/game/nacht-der-untoten-waw-zombies",
+   "destination": "/game/world-at-war-zombies-all-4-maps",
+   "permanent": true
+  },
+  {
+   "source": "/game/borderhold",
+   "destination": "/category/multi",
+   "permanent": true
+  },
+  {
+   "source": "/game/smash-web-melee-online",
+   "destination": "/category/multi",
+   "permanent": true
+  },
+  {
+   "source": "/game/pokebattles-pokemon-x-backpack-battles",
+   "destination": "/category/pokemon",
+   "permanent": true
+  },
+  {
+   "source": "/game/bravery",
+   "destination": "/category/indie",
+   "permanent": true
+  },
+  {
+   "source": "/game/m-i-s-t-a-r",
+   "destination": "/category/shoot",
+   "permanent": true
+  },
+  {
+   "source": "/game/vonn",
+   "destination": "/category/strategy",
+   "permanent": true
+  },
+  {
+   "source": "/game/torpeduck",
+   "destination": "/category/multi",
+   "permanent": true
+  },
+  {
+   "source": "/game/pond-royale",
+   "destination": "/category/multi",
+   "permanent": true
+  },
+  {
+   "source": "/game/gauss-wars",
+   "destination": "/category/strategy",
+   "permanent": true
+  },
+  {
+   "source": "/game/pokemon-snake",
+   "destination": "/category/pokemon",
+   "permanent": true
+  },
+  {
+   "source": "/game/hellstrand",
+   "destination": "/category/strategy",
+   "permanent": true
   }
  ],
  "headers": [
